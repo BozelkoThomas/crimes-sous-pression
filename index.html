@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="fr" data-theme="winter">
+
+<head>
+  <!-- Métadonnées et feuille de style -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accueil - Crimes sous pression</title>
+  <script type="module" crossorigin src="./assets/main-C-TH8LHW.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/main-u6vBqX8G.css">
+</head>
+
+<body class="min-h-screen">
+
+  <!-- En-tête et barre de navigation -->
+  <header>
+    <div class="navbar bg-base-300 shadow-sm px-4 fixed top-0 z-50 min-w-0">
+
+      <!-- Menu déroulant sur téléphone -->
+      <div class="navbar-start">
+        <div class="dropdown">
+          <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              class="h-6 w-6 sm:h-8 sm:w-8 lucide lucide-menu preview-icon">
+              <path d="M4 5h16" />
+              <path d="M4 12h16" />
+              <path d="M4 19h16" />
+            </svg>
+          </div>
+          <ul tabindex="-1"
+            class="menu menu-sm dropdown-content bg-base-300 rounded-box z-1 mt-3 w-52 p-2 shadow gap-2">
+            <li><a class="link-primary text-xl" href="./index.html">Accueil</a></li>
+            <li><a class="text-xl" href="./jeu.html">Jeu</a></li>
+            <li><a class="text-xl" href="./contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Nom du site -->
+        <a class="btn btn-ghost text-md sm:text-xl">Crimes sous pression</a>
+      </div>
+
+      <!-- Navigation sur ordinateur -->
+      <div class="navbar-center hidden lg:flex">
+        <ul class="menu menu-horizontal px-1 text-xl">
+          <li><a class="link-primary" href="./index.html">Accueil</a></li>
+          <li><a href="./jeu.html">Jeu</a></li>
+          <li><a href="./contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Contrôle du thème -->
+      <div class="navbar-end gap-2 sm:gap-4">
+        <label class="swap swap-rotate h-8 w-8 sm:h-10 sm:w-10 place-items-center">
+
+          <!-- Case à cocher pour le thème -->
+          <input id="theme" type="checkbox" class="theme-controller" value="night" />
+
+          <!-- Icône du soleil -->
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            class="swap-off h-6 w-6 sm:h-8 sm:w-8 lucide lucide-sun preview-icon">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2" />
+            <path d="M12 20v2" />
+            <path d="m4.93 4.93 1.41 1.41" />
+            <path d="m17.66 17.66 1.41 1.41" />
+            <path d="M2 12h2" />
+            <path d="M20 12h2" />
+            <path d="m6.34 17.66-1.41 1.41" />
+            <path d="m19.07 4.93-1.41 1.41" />
+          </svg>
+
+          <!-- Icône de la lune -->
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            class="swap-on h-6 w-6 sm:h-8 sm:w-8 lucide lucide-moon preview-icon">
+            <path
+              d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" />
+          </svg>
+        </label>
+
+        <!-- Contrôle de l'audio -->
+        <label class="swap h-8 w-8 sm:h-10 sm:w-10 place-items-center">
+
+          <!-- Case à cocher pour le son -->
+          <input id="btn-audio" type="checkbox" />
+
+          <!-- Icône du son activé -->
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            class="swap-on h-6 w-6 sm:h-8 sm:w-8 lucide lucide-volume-2 preview-icon">
+            <path
+              d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z" />
+            <path d="M16 9a5 5 0 0 1 0 6" />
+            <path d="M19.364 18.364a9 9 0 0 0 0-12.728" />
+          </svg>
+
+          <!-- Icône du son coupé -->
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            class="swap-off h-6 w-6 sm:h-8 sm:w-8 lucide lucide-volume-x preview-icon">
+            <path
+              d="M11 4.702a.7.7 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.7.7 0 0 0 11 19.298z" />
+            <path d="m16.5 14.5 5-5" />
+            <path d="m16.5 9.5 5 5" />
+          </svg>
+
+          <!-- Audio -->
+          <audio id="audio" src="./assets/city-ambiance-BLsuoQsH.mp3" loop></audio>
+        </label>
+      </div>
+    </div>
+  </header>
+
+  <!-- Contenu principal -->
+  <main>
+
+    <!-- Bannière principale -->
+    <section class="fade-in-section">
+      <div class="hero min-h-screen" style="background-image: url(./assets/scene_jour-BbepdIC8.webp);">
+        <div class="hero-overlay"></div>
+        <div class="hero-content text-neutral-content text-center px-8">
+          <div class="pt-20">
+            <h1 class="titre mb-5 text-4xl sm:text-6xl font-bold">Crimes sous pression</h1>
+            <p class="mb-5 text-lg">
+              Remboursez votre dette avant qu'il ne soit trop tard...
+            </p>
+            <div class="aura">
+              <button class="btn btn-primary w-60 h-12 text-xl">
+                <a href="https://bozelkothomas.itch.io/crimes-sous-pression" target="_blank">Jouer sur itch.io</a>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="infos"
+      class="fade-in-section flex flex-col justify-center items-center gap-8 sm:gap-16 py-8 sm:py-16 bg-base-200">
+
+      <h2 class="text-3xl sm:text-5xl font-bold">Informations</h2>
+
+      <!-- Conteneur 1 -->
+      <div class="flex gap-8 sm:gap-16 flex-wrap justify-center items-center px-6">
+
+        <!-- Carte informative -->
+        <div id="carte-1" class="stats bg-base-100 border-base-300 border">
+          <div class="stat">
+            <div class="stat-title">Date de sortie</div>
+            <div class="stat-value text-base sm:text-3xl"><span></span> Décembre 2026</div>
+          </div>
+          <div class="stat">
+            <div class="stat-title">Plateforme</div>
+            <div class="stat-value text-base sm:text-3xl"><a class="link link-hover" href="https://itch.io"
+                target="_blank">itch.io</a></div>
+          </div>
+        </div>
+
+        <div id="carte-2" class="flex items-center">
+          <!-- Widget sur téléphone -->
+          <iframe class="sm:hidden" frameborder="0"
+            src="https://itch.io/embed/5509506?bg_color=0F172A&amp;fg_color=C9CBD0&amp;link_color=3abdf8&amp;border_color=0c1425"
+            width="208" height="167"><a href="https://bozelkothomas.itch.io/crimes-sous-pression">Crimes sous pression
+              by
+              BozelkoThomas</a></iframe>
+
+          <!-- Widget sur ordinateur -->
+          <iframe id="carte-2" class="hidden sm:block" frameborder="0"
+            src="https://itch.io/embed/5509506?bg_color=0F172A&amp;fg_color=C9CBD0&amp;link_color=3abdf8&amp;border_color=0c1425"
+            width="552" height="167"><a href="https://bozelkothomas.itch.io/crimes-sous-pression">Crimes sous pression
+              by
+              BozelkoThomas</a></iframe>
+        </div>
+
+      </div>
+
+      <!-- Conteneur 2 -->
+      <div class="flex gap-8 sm:gap-16 flex-wrap justify-center items-center px-6">
+
+        <!-- Carte 1 -->
+        <div id="carte-3" class="card bg-base-100 image-cover w-[90%] sm:w-120 h-80 shadow-sm">
+          <figure>
+            <img src="./assets/image-2-petit-Bt7y0QFA.webp" alt="Capture du jeu" />
+          </figure>
+          <div class="card-body">
+            <h2 class="card-title">Découvrez le jeu</h2>
+            <p>Plongez dans l'univers de Crimes sous pression et explorez la ville!</p>
+            <div class="card-actions justify-end">
+              <a class="btn btn-primary" href="./jeu.html">Découvrir</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Carte 2 -->
+        <div id="carte-4" class="card bg-base-100 image-cover w-[90%] sm:w-120 h-80 shadow-sm">
+          <figure>
+            <img src="./assets/image-1-petit-cJGIUdKE.webp" alt="Capture du jeu" />
+          </figure>
+          <div class="card-body">
+            <h2 class="card-title">Donnez votre avis</h2>
+            <p>Vous avez des questions, commentaires ou propositions? Contactez-moi!</p>
+            <div class="card-actions justify-end">
+              <a class="btn btn-primary" href="./contact.html">Contacter</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Pied de page -->
+  <footer>
+    <footer class="footer footer-horizontal footer-center bg-base-300 text-base-content rounded p-10">
+      <nav class="grid grid-flow-col gap-6">
+        <a class="link link-hover text-xl" href="https://github.com/BozelkoThomas/projet-final_interactivite-ludique"
+          target="_blank">Page GitHub</a>
+      </nav>
+
+      <!-- Crédits -->
+      <aside>
+        <p>Projet étudiant réalisé par Thomas Bozelko.<br>
+          Techniques d'intégration multimédia, Collège Montmorency.<br>
+          Non affilié aux titulaires des droits.</p>
+      </aside>
+    </footer>
+  </footer>
+
+  <!-- JavaScript -->
+</body>
+
+</html>
