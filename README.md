@@ -1,6 +1,6 @@
 # Crimes sous pression
 
-Lien du site web : [https://bozelkothomas.github.io/crimes-sous-pression/]
+Lien du site web : https://bozelkothomas.github.io/crimes-sous-pression/
 
 ## Utilisation de l'IA
 
